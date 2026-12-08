@@ -42,4 +42,4 @@ No closed same-family comp exists: scanned all 646 resolved comps via API (statu
 - About: homepage https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f + topic makefun (set via gh repo edit, verified via gh repo view).
 
 ## Status
-Build + local check + commit + push done. STOPPED before bundle/submit per brief (parent re-bundles from muse.db + submits). Submission pending parent.
+Build + local check + commit + push done. STOPPED before bundle/submit per brief (parent re-bundles from muse.db + submits). Submission pending parent. Commit: 3ae1e507815ac26faf34221bd0a4654d70147e21.

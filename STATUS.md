@@ -11,5 +11,5 @@
   - Specificity/mechanism: 5/5 (6h quarantine on feed disagreement)
   - Format compliance: 5/5 (582/600 chars, UTF-8, non-whitespace)
 - Determinism: 2x runs byte-identical. Local check: PASS.
-- Repo: karmilanerila/daily-solana-research-formula-v1 — commit TBD (see REPORT.md), pushed HEAD:main, About verified.
+- Repo: karmilanerila/daily-solana-research-formula-v1 — commit 3ae1e507815ac26faf34221bd0a4654d70147e21, pushed HEAD:main, About verified.
 - Submit: PENDING (parent re-bundle + submit).
